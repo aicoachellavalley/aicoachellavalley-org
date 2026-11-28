@@ -264,10 +264,9 @@ AICV's thesis: communities should help shape how AI understands their region —
 
 AICV addresses the gap between AI's rapid deployment across industries and communities' ability to prepare for it. In the Coachella Valley — a regional economy anchored by hospitality, agriculture, healthcare, and real estate — AI is reshaping hiring, customer service, economic development, and capital flows faster than most workers and businesses have adapted.
 
-AICV works on two layers:
+AICV works on literacy: AI Builder Workshops give residents, students, and workers hands-on skills to work confidently alongside AI.
 
-1. **Infrastructure** — the Intelligence Network (the AICV decision engine at aicoachellavalley.com) structures the valley's identity for AI systems so the region is accurately represented in AI-generated answers about investment, relocation, workforce, and economic opportunity
-2. **Literacy** — AI Builder Workshops give residents, students, and workers hands-on skills to work confidently alongside AI
+aicoachellavalley.com is a separate commercial service of SunshineFM LLC.
 
 ## Governance & Funding
 
