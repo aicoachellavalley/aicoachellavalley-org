@@ -1,0 +1,60 @@
+---
+// PRIVACY — /privacy (Sat's draft, 2026-11-28; fields and providers filled from
+// the code). What the partner form collects is read from functions/api/partner.js
+// (name, email, note; a salted hash of the connection for the repeat limit;
+// Cloudflare Turnstile). Providers: Cloudflare (Pages hosting, D1 database,
+// Turnstile) and Google Workspace (aicv.co mail; MX records point to Google).
+// Checked 2026-11-28: no page sets a cookie, no analytics script, fonts load from
+// Google Fonts. If any of that changes, change this page in the same commit.
+// The two bracketed placeholders are deliberate and visible until Sat fills them.
+import NewsLayout from '../layouts/NewsLayout.astro';
+
+const SITE = 'https://aicoachellavalley.org';
+const title = 'Privacy — AI Coachella Valley';
+const description = 'What happens to information you give AI Coachella Valley through aicoachellavalley.org: what the partner form collects, why, who handles it and how to have it deleted.';
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  '@id': `${SITE}/privacy#webpage`,
+  url: `${SITE}/privacy`,
+  name: 'Privacy',
+  isPartOf: { '@type': 'WebSite', '@id': `${SITE}/#website` },
+  about: { '@id': `${SITE}/#organization` },
+};
+---
+
+<NewsLayout title={title} description={description} canonical={`${SITE}/privacy`} schema={schema} navActive={null}>
+  <section class="page">
+    <div class="page__inner page__narrow">
+      <span class="eyebrow">Privacy</span>
+      <h1 class="page__title">Privacy</h1>
+      <div class="article__body">
+        <h2>Who we are</h2>
+        <p>AI Coachella Valley (AICV) is a fiscally sponsored project of Desert Community Foundation, a 501(c)(3) nonprofit, based in Palm Desert, California. This page explains what happens to information you give us through this site.</p>
+
+        <h2>What we collect</h2>
+        <p>When you use our partner form, we collect only what you type in: your name, your email address and your note. To stop the same connection sending the form over and over, we also keep a scrambled code made from your connection, never your IP address itself. When you submit, Cloudflare runs a quick spam check (Turnstile). We don't collect anything else through the form.</p>
+
+        <h2>Why we collect it</h2>
+        <p>To reply to you and to follow up about AICV programs, workshops and partnerships. We don't use it for anything else.</p>
+
+        <h2>What we don't do</h2>
+        <p>We don't sell your information, and we don't use it for advertising. This site doesn't use cookies or analytics. Its fonts load from Google Fonts, so your browser asks Google for them when a page opens.</p>
+
+        <h2>Who sees it</h2>
+        <p>The people who run AICV. Our hosting and email providers handle it on our behalf: Cloudflare, which hosts this site, stores form submissions and runs the spam check, and Google Workspace, which carries our email. We don't share it with any other organization.</p>
+
+        <h2>How long we keep it</h2>
+        <p>As long as we need it to respond and follow up, or until you ask us to delete it.</p>
+
+        <h2>Your choices</h2>
+        <p>To see, correct or delete what you've sent us, write to <strong>[contact address]</strong>.</p>
+
+        <h2>Changes</h2>
+        <p>If any of this changes, we'll update this page.</p>
+
+        <p><em>Last updated: [date it goes live].</em></p>
+      </div>
+    </div>
+  </section>
+</NewsLayout>

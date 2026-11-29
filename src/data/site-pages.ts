@@ -161,6 +161,15 @@ export const pages: SitePage[] = [
       'editorial coverage of AI in the Coachella Valley — what is happening across the nine cities, and why it matters here. Individual articles are listed below; RSS at /news/rss.xml',
   },
   {
+    path: '/privacy',
+    file: 'src/pages/privacy.astro',
+    lastmod: '2026-11-28',
+    changefreq: 'yearly',
+    priority: 0.3,
+    llms:
+      'what the partner form collects (name, email, note), why, who handles it (Cloudflare hosting and Google Workspace email), that the site uses no cookies or analytics, and how to have your information deleted',
+  },
+  {
     path: '/author/sat-singh',
     file: 'src/pages/author/sat-singh.astro',
     lastmod: '2026-08-10',
@@ -266,7 +275,7 @@ AICV addresses the gap between AI's rapid deployment across industries and commu
 
 AICV works on two layers:
 
-1. **Infrastructure** — the Intelligence Network (the AICV decision engine at aicoachellavalley.com) structures the valley's identity for AI systems so the region is accurately represented in AI-generated answers about investment, relocation, workforce, and economic opportunity
+1. **Infrastructure** — aicoachellavalley.com, AICV's own business-intelligence site (the Intelligence Network), structures the valley's identity for AI systems so the region is accurately represented in AI-generated answers about investment, relocation, workforce, and economic opportunity
 2. **Literacy** — AI Builder Workshops give residents, students, and workers hands-on skills to work confidently alongside AI
 
 ## Governance & Funding

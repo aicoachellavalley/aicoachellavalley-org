@@ -87,7 +87,7 @@ const DCF_RELATIONSHIP: FaqEntry = {
 const ORG_VS_COM: FaqEntry = {
   question: "What's the relationship between aicoachellavalley.org and aicoachellavalley.com?",
   answer:
-    "They share a name and a founder, not a company. This site — the .org — is AICV, a fiscally sponsored project of Desert Community Foundation. Everything here is grant-funded: workshops, AI Tinkerers Coachella Valley, and The AI Beat. aicoachellavalley.com is a commercial product of SunshineFM LLC, a separate company. If you're looking for the nonprofit work, you're in the right place.",
+    "They are both AICV. This site — the .org — covers AICV's programs: workshops, AI Tinkerers Coachella Valley, and The AI Beat. aicoachellavalley.com is AICV's own business-intelligence site: dated, sourced research on the Coachella Valley and free tools that show how AI agents read a business's website. Both belong to AI Coachella Valley, a fiscally sponsored project of Desert Community Foundation.",
 };
 
 const WHO_FUNDS: FaqEntry = {

@@ -41,5 +41,13 @@
       "name": "ask_the_desk",
       "description": "Ask one AICV desk a question. Returns in-scope records with label, date, source and official contact, or says plainly that the question is outside coverage. Read-only. No bookings or payments."
     }
-  ]
+  ],
+  "_meta": {
+    "publisher": {
+      "name": "AI Coachella Valley",
+      "operator": "AI Coachella Valley, a fiscally sponsored project of Desert Community Foundation",
+      "location": "Palm Desert, California, USA",
+      "contact": "sat@aicv.co"
+    }
+  }
 }
