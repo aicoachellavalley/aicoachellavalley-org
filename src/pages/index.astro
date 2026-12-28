@@ -39,7 +39,7 @@ import Footer from '../components/Footer.astro';
 // authored, in place, matching the other five pages.
 // ════════════════════════════════════════════════════════════════════════════
 import { getCollection } from 'astro:content';
-import { latestFromAicvNews, AICV_NEWS } from '../lib/aicv-news';
+import { latestFromAicvNews, AICV_NEWS, formatAicvNewsDate } from '../lib/aicv-news';
 import eventsData from '../data/events.json';
 
 // DERIVED, not typed. The homepage and /events must state the SAME number, and
@@ -63,8 +63,9 @@ const articles = fromFeed
   ? latest.map((it) => ({ href: it.link, date: it.date, title: it.title, description: it.description, type: it.type, external: true }))
   : archive.map((a) => ({ href: `/news/${a.id}`, date: a.data.date, title: a.data.title, description: a.data.description, type: 'From the archive', external: false }));
 
-const fmt = (d) =>
+const fmtArchive = (d) =>
   d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+const fmt = fromFeed ? formatAicvNewsDate : fmtArchive;
 ---
 <!DOCTYPE html>
 <html lang="en">
@@ -101,7 +102,7 @@ const fmt = (d) =>
 
        ⚠ Bump this when you change the page, or delete the field. A freshness
        claim nobody maintains is worse than none. */}
-  <meta name="last-modified" content="2026-09-02">
+  <meta name="last-modified" content="2026-12-28">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
@@ -1025,7 +1026,7 @@ const fmt = (d) =>
         <h3 class="prog-title">AICV Workshops</h3>
         <p class="prog-tagline">Hands-on AI training at the Entrepreneurial Resource Center (ERC) in Palm Desert.</p>
         <p class="prog-body">{sessionCount} sessions across {seriesCount} series for small business owners, students, nonprofit staff, and people whose jobs are changing.</p>
-        <a href="/events" class="prog-tag">See upcoming sessions →</a>
+        <a href="/events" class="prog-tag">See past sessions →</a>
       </div>
 
       <div class="prog-card prog-card--featured" aria-label="Live program">

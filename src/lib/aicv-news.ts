@@ -26,6 +26,17 @@ export interface AicvNewsItem {
   type: string;
 }
 
+// Feed pubDates are real timestamps (often evening Pacific). Formatting them in
+// UTC rolls stories published after 4 p.m. Pacific onto the next calendar day.
+// .org archive posts stay on UTC: those dates are date-only and must not shift.
+export const formatAicvNewsDate = (d: Date) =>
+  d.toLocaleDateString('en-US', {
+    year: 'numeric',
+    month: 'long',
+    day: 'numeric',
+    timeZone: 'America/Los_Angeles',
+  });
+
 const unescape = (s: string) =>
   s.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").trim();
 const tag = (xml: string, name: string) => {
