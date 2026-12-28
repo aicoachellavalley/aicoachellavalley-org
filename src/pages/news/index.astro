@@ -1,7 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import NewsLayout from '../../layouts/NewsLayout.astro';
-import { latestFromAicvNews, AICV_NEWS } from '../../lib/aicv-news';
+import { latestFromAicvNews, AICV_NEWS, formatAicvNewsDate } from '../../lib/aicv-news';
 
 const SITE = 'https://aicoachellavalley.org';
 
@@ -66,7 +66,7 @@ const schema = {
             {latest.map((it) => (
               <li class="news-item news-item--out">
                 <span class="news-item__cat">{it.type}</span>
-                <span class="news-item__date">{fmt(it.date)}</span>
+                <span class="news-item__date">{formatAicvNewsDate(it.date)}</span>
                 <h3 class="news-item__title">
                   <a href={it.link} rel="noopener">{it.title} <span class="news-item__out" aria-hidden="true">→</span></a>
                 </h3>

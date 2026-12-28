@@ -1,8 +1,8 @@
 {
-  "assembled_at": "2026-10-31",
+  "assembled_at": "2026-12-28",
   "source": "hand-assembled",
   "calendar_id": "cal-123s6rDFxeKQjJd",
-  "note": "This file was assembled BY HAND. Luma exposes no export and no API on this calendar, so there is no upstream to re-derive it from. 28 of the original hand-assembled events appear on NO public surface — the Luma calendar's own past view lists 14. If this file is lost, those 28 events are gone. Nothing detects drift from Luma, by design: past events do not change, and upcoming events are announced in the news; the Luma iframe was removed from /events on August 27, 2026. Titles are normalised on entry, three ways, each one ruled rather than inherited: Luma's own titles carry emoji (🌟, 🚀) and these do not; five ALL-CAPS rows were title-cased; and the \"(AICV)\" suffix was dropped from the AI Super Users rows, which is AICV's own site and did not need saying. The September 12, 2026 hackathon was added from the AICV News recap and organizer reporting; its source_url identifies that record. The October 28, 2026 inaugural AI Tinkerers meetup was added from organizer reporting and the AICV News article on Noah Duesterberg-Chavez’s journalism demo; its source_url identifies that reporting.",
+  "note": "This file was assembled BY HAND. Luma exposes no export and no API on this calendar, so there is no upstream to re-derive it from. 28 of the original hand-assembled events appear on NO public surface — the Luma calendar's own past view lists 14. If this file is lost, those 28 events are gone. Nothing detects drift from Luma, by design: past events do not change, and upcoming events are announced in the news; the Luma iframe was removed from /events on August 27, 2026. Titles are normalised on entry, three ways, each one ruled rather than inherited: Luma's own titles carry emoji (🌟, 🚀) and these do not; five ALL-CAPS rows were title-cased; and the \"(AICV)\" suffix was dropped from the AI Super Users rows, which is AICV's own site and did not need saying. The September 12, 2026 hackathon was added from the AICV News recap and organizer reporting; its source_url identifies that record. The October 28, 2026 inaugural AI Tinkerers meetup was added from organizer reporting and the AICV News article on Noah Duesterberg-Chavez’s journalism demo; its source_url identifies that reporting. The December 5, 2026 Claude for Nonprofits Saturday Morning AI workshop was added from the .org news post and Sat Singh's confirmation that he held the session; its source_url identifies that news post.",
   "venue": {
     "name": "Entrepreneurial Resource Center (ERC)",
     "display": "Entrepreneurial Resource Center (ERC) in Palm Desert",
@@ -280,6 +280,13 @@
       "series": "AI Tinkerers Coachella Valley",
       "synopsis": "The inaugural chapter meetup brought AI builders to Palm Desert ERC to demonstrate their work. Noah Duesterberg-Chavez presented California Opinion Pulse, a newsletter prototype combining automated collection of opinion articles with human editorial selection, and brought workflow reliability and reader access questions to the room.",
       "source_url": "https://aicv.news/news/california-opinion-pulse-human-editor"
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Saturday Morning AI — Claude for Nonprofits",
+      "series": "Saturday Morning AI",
+      "synopsis": "A Saturday Morning AI working lunch for Coachella Valley nonprofit executive directors, staff, board members and volunteers, held at the Entrepreneurial Resource Center in Palm Desert. The free, hands-on session was built for beginners around Claude for Nonprofits. It started from who an organization is, how it sounds, and what it knows, then moved to a live fundraising task using the organization's own material. The practices carry over for teams already using ChatGPT or Microsoft Copilot.",
+      "source_url": "https://aicoachellavalley.org/news/claude-for-nonprofits-working-lunch-palm-desert"
     }
   ]
 }
