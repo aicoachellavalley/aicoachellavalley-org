@@ -96,8 +96,13 @@
       </div>
     </div>
     <div class="footer__bottom">
-      <div class="footer__copy">© {new Date().getFullYear()} AI Coachella Valley</div>
+      <div class="footer__copy">© <span data-copyright-year>{new Intl.DateTimeFormat('en-US', { timeZone: 'America/Los_Angeles', year: 'numeric' }).format(new Date())}</span> AI Coachella Valley</div>
       <div class="footer__tagline">AI training and in-person events across the valley since 2025.</div>
     </div>
   </div>
 </footer>
+<script is:inline>
+  document.querySelectorAll('[data-copyright-year]').forEach((el) => {
+    el.textContent = new Intl.DateTimeFormat('en-US', { timeZone: 'America/Los_Angeles', year: 'numeric' }).format(new Date());
+  });
+</script>

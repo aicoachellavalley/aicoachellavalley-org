@@ -335,11 +335,16 @@
       </div>
     </div>
     <div class="footer__bottom">
-      <div class="footer__copy">© 2026 AI Coachella Valley</div>
+      <div class="footer__copy">© <span data-copyright-year>2027</span> AI Coachella Valley</div>
       <div class="footer__tagline">AI training and in-person events across the valley since 2025.</div>
     </div>
   </div>
 </footer>
+<script>
+  document.querySelectorAll('[data-copyright-year]').forEach((el) => {
+    el.textContent = new Intl.DateTimeFormat('en-US', { timeZone: 'America/Los_Angeles', year: 'numeric' }).format(new Date());
+  });
+</script>
 
 <!-- Cloudflare Turnstile -->
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
